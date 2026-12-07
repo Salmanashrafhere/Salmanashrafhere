@@ -8,7 +8,8 @@ Specializing in Agentic AI Workflows, RAG Systems, Full-Stack SaaS, and Enterpri
 ### 🚀 What I Build
 - **Agentic AI & RAG Systems:** Autonomous multi-agent pipelines, AI voice calling agents, and domain-specific knowledge retrieval systems.
 - **Enterprise & SAP AI:** Custom agent extensions using **SAP Joule Studio**, workflow orchestration with **n8n**, **Make**, and REST APIs.
-- **Full-Stack AI SaaS:** End-to-end web apps and Chrome extensions built with **React, Vite, Tailwind CSS, Node.js, and Supabase**.
+- **Full-Stack AI SaaS:** End-to-end web apps and Chrome extensions built with **React, Vite, Tailwind CSS, Node.js, and Supabase
+Full-stack guest house and short-term accommodation booking web platform built with TypeScript.**.
 
 ---
 
